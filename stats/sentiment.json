@@ -1,51 +1,51 @@
 {
-  "updatedAt": "2026-12-01T19:32:36.579Z",
+  "updatedAt": "2026-12-02T14:10:57.793Z",
   "fng": {
     "value": 12,
     "classification": "Extreme Fear",
-    "delta1d": -7,
-    "delta7d": -1,
+    "delta1d": 0,
+    "delta7d": 1,
     "score": -0.76
   },
   "market24h": {
-    "cryptoAvgPct": 4.086,
-    "eurPct": -0.284,
-    "goldPct": -0.482,
-    "riskBias": 1,
-    "usdProxyBias": 0.284,
+    "cryptoAvgPct": -0.969,
+    "eurPct": -0.321,
+    "goldPct": 0.38,
+    "riskBias": -0.242,
+    "usdProxyBias": 0.321,
     "symbols": {
       "BTCUSDT": {
-        "pct24h": 4.495,
-        "last": 60717.64,
-        "quoteVolM": 1581.9
+        "pct24h": -1.556,
+        "last": 59440.35,
+        "quoteVolM": 1174.4
       },
       "ETHUSDT": {
-        "pct24h": 3.999,
-        "last": 1690.38,
-        "quoteVolM": 727
+        "pct24h": -1.51,
+        "last": 1667.38,
+        "quoteVolM": 450.9
       },
       "BNBUSDT": {
-        "pct24h": 3.16,
-        "last": 563.15,
-        "quoteVolM": 72.1
+        "pct24h": 0.245,
+        "last": 561.14,
+        "quoteVolM": 80.5
       },
       "EURUSDT": {
-        "pct24h": -0.284,
-        "last": 1.0868,
-        "quoteVolM": 7.1
+        "pct24h": -0.321,
+        "last": 1.0863,
+        "quoteVolM": 5.9
       },
       "SOLUSDT": {
-        "pct24h": 4.69,
-        "last": 73.66,
-        "quoteVolM": 166.6
+        "pct24h": -1.057,
+        "last": 72.11,
+        "quoteVolM": 129
       },
       "PAXGUSDT": {
-        "pct24h": -0.482,
-        "last": 3606.49,
-        "quoteVolM": 10.9
+        "pct24h": 0.38,
+        "last": 3646.95,
+        "quoteVolM": 9.4
       }
     }
   },
-  "regime": "RISK_ON",
-  "riskScore": 0.208
+  "regime": "RISK_OFF",
+  "riskScore": -0.475
 }
